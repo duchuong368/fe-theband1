@@ -1,0 +1,40 @@
+.banner img {
+  display: block;
+  height: auto;
+  width: 100%;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  margin: 0 auto;
+  height: 600px;
+  max-width: 686px;
+  width: 90%;
+  padding: 64px 16px;
+  text-align: center;
+  line-height: 1.6;
+  justify-content: center;
+}
+
+.content p {
+  text-align: justify; /* justify alignment for readability */
+  margin-top: 30px;
+}
+
+
+/* .banner-item{
+  position: relative;
+}
+
+.banner-text{
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  color: #fff;
+  
+  justify-content: flex-end;
+  align-items: center;
+  padding-bottom: 20px ;
+} */

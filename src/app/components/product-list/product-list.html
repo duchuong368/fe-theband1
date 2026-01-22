@@ -1,0 +1,22 @@
+<main>
+  <h1>Sản phẩm nổi bật</h1>
+
+  <div class="container">
+    <div class="product-list">
+      <div class="product-card" *ngFor="let p of products()">
+        <div class="img">
+          <img
+            src="https://product.hstatic.net/1000379731/product/tai_xuong__1__14bb769cfbbb4bbcbc92a52969f2b85b.png"
+            alt=""
+          />
+        </div>
+
+        <h2>Sản phẩm: {{ p.nameProduct }}</h2>
+        <p>Giá: ${{ p.price }}</p>
+        <p>Mô tả: {{ p.description }}</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal"></div>
+</main>

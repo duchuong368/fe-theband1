@@ -1,0 +1,21 @@
+<div>
+  <p>Couter value: {{ couterValue() }}</p>
+  <p>Double value: {{ doubleCount$() }}</p>
+  <p>Time value: {{ timeValue() }}</p>
+
+  <button (click)="increment()">Increment</button>
+  <button (click)="reset()">Reset</button>
+  <button (click)="decrement()">Decrement</button>
+  <button (click)="double()">Double</button>
+</div>
+
+<div>
+  <input type="text" placeholder="nhap vao day" (input)="onInput($event)" />
+
+  <p>In ra: {{ keyword() }}</p>
+
+  <input type="number" placeholder="nhap A" (input)="onInputA($event)" />
+  <input type="number" placeholder="nhap B" (input)="onInputB($event)" />
+
+  <p>Sum: {{ sum() }}</p>
+</div>

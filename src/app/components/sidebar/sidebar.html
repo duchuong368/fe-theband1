@@ -1,0 +1,46 @@
+<link
+  rel="stylesheet"
+  href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css"
+/>
+
+<div class="main">
+  <div class="sidebar">
+    <div class="header" routerLink="/">
+      <h2>
+        <span><i class="bi bi-house"></i></span>
+        <span style="padding-left: 10px">Home</span>
+      </h2>
+    </div>
+
+    <div class="content">
+      <ul class="item">
+        <li
+          routerLink="/admin"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{ exact: true }"
+        >
+          <span><i class="bi bi-person-circle"></i></span>
+          <span style="padding-left: 10px">User</span>
+        </li>
+
+        <li routerLink="/product" routerLinkActive="active">
+          <span> <i class="bi bi-box"></i></span>
+          <span style="padding-left: 10px">Product </span>
+        </li>
+      </ul>
+    </div>
+
+    <div class="footer">
+      <div class="flex justify-content-center p-4">
+        <button
+          type="button"
+          class="logout btn btn-secondary"
+          style="width: 120px"
+          (click)="logOut()"
+        >
+          Logout
+        </button>
+      </div>
+    </div>
+  </div>
+</div>

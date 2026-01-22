@@ -1,0 +1,212 @@
+main {
+  margin-left: 300px;
+  margin-top: 150px;
+  display: block;
+  width: 1000px;
+  /* height: 100vh; */
+
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  border-radius: 10px;
+  box-sizing: border-box;
+
+  background-color: #f0f0f0; /* LightGray */
+}
+
+.layout {
+  display: block;
+  padding: 20px;
+}
+
+.btn {
+  display: flex;
+  gap: 50px;
+  border: none;
+  width: 100%;
+}
+
+.btn-create {
+  border: none;
+  background-color: #fff;
+  color: #333;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  cursor: pointer;
+}
+.btn-create:hover {
+  background-color: var(--bs-primary); /* đổi màu khi hover */
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2); /* shadow lớn hơn */
+  color: #fff;
+  transform: translateY(-2px); /* nhấc nhẹ button */
+}
+
+.btn-create:active {
+  transform: translateY(1px); /* khi nhấn xuống */
+  box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+}
+
+.table {
+  margin-top: 20px;
+}
+
+.user-table {
+  /* width: 1000px; */
+  width: 100%;
+
+  table-layout: fixed;
+  border-collapse: collapse;
+  font-size: 16px;
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.15);
+}
+
+.user-table th {
+  background-color: #c5c0c0;
+}
+
+.user-table th,
+.user-table td {
+  padding: 14px 20px;
+  border: 1px solid #e0e0e0;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.overlay {
+  position: fixed;
+  /* top,bottom,right,left=inset */
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 10;
+}
+
+.form {
+  box-sizing: border-box;
+}
+
+.form-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+
+  background: #fff;
+  padding: 30px;
+  width: 500px;
+  border-radius: 8px;
+  z-index: 11;
+  display: flex;
+  flex-direction: column;
+}
+
+.form-modal input {
+  width: 80%;
+  padding: 10px;
+  margin-bottom: 12px;
+}
+
+.btn-save {
+  display: flex;
+  height: 30px;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-actions {
+  display: flex;
+  justify-content: center;
+
+  gap: 12px;
+}
+
+.btn-actions button:hover {
+  cursor: pointer;
+}
+
+.form-modal button {
+  border: none;
+  border-radius: 5px;
+  background-color: #73d2e6;
+  width: 100px;
+  height: 30px;
+}
+
+.form-modal button:hover {
+  box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+  transform: translateY(-2px); /* nhấc nhẹ button */
+}
+
+.form-modal button:active {
+  transform: translateY(1px);
+}
+
+.btn-actions-delete {
+  color: var(--bs-danger);
+  border: solid 2px;
+  border-radius: 8px;
+  background-color: #fff;
+  background: none;
+  margin-left: 12px;
+  &:hover {
+    background-color: var(--bs-danger);
+    color: #fff;
+  }
+}
+
+.btn-actions-delete > span {
+  padding: 5px;
+}
+
+.btn-actions-edit {
+  border: none;
+  background: none;
+  color: var(--bs-warning);
+  border: solid 2px;
+  border-color: var(--bs-warning);
+  border-radius: 8px;
+  &:hover {
+    background-color: var(--bs-warning);
+    color: #fff;
+  }
+}
+
+.user-table td.btn-actions {
+  padding: 12px 16px;
+  text-align: center;
+  vertical-align: middle;
+  overflow: visible;
+  height: 100%;
+  display: table-cell;
+  white-space: nowrap;
+}
+
+.btn-excel {
+  margin-left: auto;
+  width: 150px;
+  margin-right: 20px;
+  background-color: var(--bs-success);
+  color: #fff;
+  &:hover {
+    background-color: var(--bs-success);
+    color: #fff;
+  }
+}
+
+.search-input {
+  height: 42px;
+  width: 260px;
+
+  margin-top: 5px;
+  padding: 0 14px;
+  margin-left: auto;
+  border-radius: 20px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 14px;
+  transition: all 0.25s ease;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+}
+
+.search-input:hover {
+  border-color: var(--bs-primary);
+  box-shadow: 0 0 0 5px rgba(13, 110, 253, 0.2);
+}
